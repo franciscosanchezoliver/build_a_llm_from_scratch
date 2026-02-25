@@ -36,4 +36,20 @@ capture deeper contextual information and subtleties of human language.
 As a result, LLMs have improved performance in a wide range of NLP tasks, 
 including text translation, sentiment analysis, question answering...
 
+Another important difference between LLMs and NLP models is that NLP models 
+were designed for specific tasks, while LLMs have a broader wide range of
+NLP tasks.
+
+The sucess of LLMs can be attributed to the transformer architecture and the
+vast amount of data on which LLMs are trained, allowing them to capture a 
+wide variety of linguistics nuances, contexts, and patterns that would be 
+difficult to code manually.
+
+# What is an LLM 
+
+Is a deep neural network designed to understand, generate and respond to 
+human-like text. There models are trained using massive amounts of text data, 
+including the entire publicly text on the internet.
+
+
 
